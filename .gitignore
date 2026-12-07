@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+/flags.csv
+/report.html
+/review/
+/ai_logs/
